@@ -1,5 +1,52 @@
 [
   {
+    "id": "e7e3012c-06c0-4a0c-8746-04b67d60f07f",
+    "url": "https://parleyway.vercel.app",
+    "canonical_url": "https://parleyway.vercel.app",
+    "domain": "parleyway.vercel.app",
+    "title": "Parleyway",
+    "clean_title": "Parleyway",
+    "raw_title": "Parleyway",
+    "description": "An AI Multi-Agent Travel Planner that orchestrates 4 specialized agents (Interest, Budget, Logistics, Planner) via SSE live-streaming to build optimized itineraries with interactive map visualization.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/parleyway-vercel-app.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-11-29T20:47:52.935461+00:00",
+    "published_at": "2026-11-29T20:47:52.935461+00:00"
+  },
+  {
+    "id": "27a1ede2-fd54-4e67-b5e8-a87b81b2b400",
+    "url": "https://gregpuzzles1.github.io/codevember-2026/",
+    "canonical_url": "https://gregpuzzles1.github.io/codevember-2026",
+    "domain": "gregpuzzles1.github.io",
+    "title": "codevember-2026",
+    "clean_title": "codevember-2026",
+    "raw_title": "codevember-2026",
+    "description": "Codevember is a creative coding challenge where you build small projects during November, often one per day based on a word or theme. A project can be an animation, a mini-game, an interactive 3D scene, or any other coding experiment.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "3D",
+      "Game"
+    ],
+    "source": "github",
+    "source_type": "creative_coding",
+    "score": 81,
+    "screenshot_path": "screenshots/gregpuzzles1-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-11-29T20:47:49.059607+00:00",
+    "published_at": "2026-11-29T20:47:49.059607+00:00"
+  },
+  {
     "id": "13eb5ac3-b6b9-448e-95b2-7eb897d23369",
     "url": "https://maciejpvp.github.io/Laytrace/",
     "canonical_url": "https://maciejpvp.github.io/laytrace",
@@ -1104,52 +1151,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-13T19:27:32.988023+00:00",
     "published_at": "2026-10-13T19:27:32.988023+00:00"
-  },
-  {
-    "id": "226f2a62-b6b3-4ef6-89fd-f3e163f28e2a",
-    "url": "https://hangul.ink/blog/hangul-day",
-    "canonical_url": "https://hangul.ink/blog/hangul-day",
-    "domain": "hangul.ink",
-    "title": "Hangul",
-    "clean_title": "Hangul",
-    "raw_title": "Show HN: Happy Hangul Day! An RNN for Generating Korean Handwriting Strokes",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Tools",
-    "tags": [
-      "Tools"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 69,
-    "screenshot_path": "screenshots/hangul-ink.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-11T17:47:24.181864+00:00",
-    "published_at": "2026-10-11T17:47:24.181864+00:00"
-  },
-  {
-    "id": "639d361e-0bc8-4cdf-83b4-1011481e3fa1",
-    "url": "https://betterwispr.com/",
-    "canonical_url": "https://betterwispr.com",
-    "domain": "betterwispr.com",
-    "title": "BetterWispr",
-    "clean_title": "BetterWispr",
-    "raw_title": "Show HN: BetterWispr – Free, open-source dictation for Mac",
-    "description": "Transform your voice into flawless text instantly with this free, open-source Mac dictation tool. No more hunting for settings—just speak and watch the magic happen.",
-    "ai_description": "Transform your voice into flawless text instantly with this free, open-source Mac dictation tool. No more hunting for settings—just speak and watch the magic happen.",
-    "category": "Audio & Voice",
-    "tags": [
-      "dictation",
-      "mac",
-      "open-source",
-      "voice-to-text"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 69,
-    "screenshot_path": "screenshots/betterwispr-com.webp",
-    "why_interesting": "It's completely free and open-source, putting professional-grade voice transcription directly on your Mac.",
-    "discovered_at": "2026-10-11T17:47:15.323745+00:00",
-    "published_at": "2026-10-11T17:47:15.323745+00:00"
   }
 ]
