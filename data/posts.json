@@ -1,5 +1,53 @@
 [
   {
+    "id": "13d0d602-4775-41a7-b497-1728b07227ec",
+    "url": "https://depuschm.github.io/procedural-generation-guidelines",
+    "canonical_url": "https://depuschm.github.io/procedural-generation-guidelines",
+    "domain": "depuschm.github.io",
+    "title": "procedural-generation-guidelines",
+    "clean_title": "procedural-generation-guidelines",
+    "raw_title": "procedural-generation-guidelines",
+    "description": "Source-linked procedural generation guidelines, general and by content type: noise, seeds, terrain, caves, dungeons, cities, items, quests and more. Case studies of how games like Minecraft, Terraria and The Binding of Isaac build their worlds, interactive demos, and skills for designing and reviewing generators.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI",
+      "Game",
+      "Design"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/depuschm-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-02T11:04:18.659526+00:00",
+    "published_at": "2026-12-02T11:04:18.659526+00:00"
+  },
+  {
+    "id": "8956225b-67d5-47ef-9ec2-41a5eee1465f",
+    "url": "https://fat16.asciitweezers.com/",
+    "canonical_url": "https://fat16.asciitweezers.com",
+    "domain": "asciitweezers.com",
+    "title": "Understanding FAT16",
+    "clean_title": "Understanding FAT16",
+    "raw_title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/fat16-asciitweezers-com.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-02T11:04:09.750376+00:00",
+    "published_at": "2026-12-02T11:04:09.750376+00:00"
+  },
+  {
     "id": "e7e3012c-06c0-4a0c-8746-04b67d60f07f",
     "url": "https://parleyway.vercel.app",
     "canonical_url": "https://parleyway.vercel.app",
@@ -1106,50 +1154,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-15T17:16:06.932340+00:00",
     "published_at": "2026-10-15T17:16:06.932340+00:00"
-  },
-  {
-    "id": "47b0169c-e9dc-4579-8afb-191cbbc97fcd",
-    "url": "https://donovan-amx.vercel.app/",
-    "canonical_url": "https://donovan-amx.vercel.app",
-    "domain": "donovan-amx.vercel.app",
-    "title": "amaxing",
-    "clean_title": "amaxing",
-    "raw_title": "amaxing",
-    "description": "Amaxing — CDMX tours & experiences (bilingual EN/ES). Small groups led by local foodies, archaeologists and art historians. Self-guided walks, interactive maps, monthly local picks, and AI-generated travel news. Per-language cart (USD/MXN), Stripe checkout, QR-coded tickets. Independent operator based in Mexico City. Book via web or WhatsApp.MCP AI",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI"
-    ],
-    "source": "github",
-    "source_type": "web_experiment",
-    "score": 81,
-    "screenshot_path": "screenshots/donovan-amx-vercel-app.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-13T19:27:46.376746+00:00",
-    "published_at": "2026-10-13T19:27:46.376746+00:00"
-  },
-  {
-    "id": "d7856a71-c75d-427d-8cc2-6f41abcaefd1",
-    "url": "https://prakharquant.github.io/orangutan-odisha-mystery/",
-    "canonical_url": "https://prakharquant.github.io/orangutan-odisha-mystery",
-    "domain": "prakharquant.github.io",
-    "title": "orangutan-odisha-mystery",
-    "clean_title": "orangutan-odisha-mystery",
-    "raw_title": "orangutan-odisha-mystery",
-    "description": "An interactive visualization exploring how five baby orangutans could have ended up in Odisha, thousands of kilometres from their natural range.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/prakharquant-github-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-13T19:27:32.988023+00:00",
-    "published_at": "2026-10-13T19:27:32.988023+00:00"
   }
 ]
