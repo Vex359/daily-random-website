@@ -1,5 +1,53 @@
 [
   {
+    "id": "25ffccd1-0112-43c4-b287-e9ae51d80a17",
+    "url": "https://pwa-lab-two.vercel.app",
+    "canonical_url": "https://pwa-lab-two.vercel.app",
+    "domain": "pwa-lab-two.vercel.app",
+    "title": "pwa-lab",
+    "clean_title": "pwa-lab",
+    "raw_title": "pwa-lab",
+    "description": "PWA Lab is a demonstration application built with React, TypeScript, and Vite for experimenting with a Progressive Web App. The interface presents the “My First PWA” main page in a responsive design, with a subtle background, a centered panel, and styles adapted for mobile devices.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI",
+      "Design"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/pwa-lab-two-vercel-app.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-05T20:47:44.036474+00:00",
+    "published_at": "2026-12-05T20:47:44.036474+00:00"
+  },
+  {
+    "id": "8b95f792-d700-4750-b4e8-621199898c66",
+    "url": "https://ruhrbin.site/Science/",
+    "canonical_url": "https://ruhrbin.site/science",
+    "domain": "ruhrbin.site",
+    "title": "Science",
+    "clean_title": "Science",
+    "raw_title": "Science",
+    "description": "Free interactive 3D simulations for physics, chemistry and math in the browser: 3D periodic table, Kepler orbits, molecules, crystal lattices, Platonic solids, surfaces and generative number art. Built with three.js.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "3D",
+      "Simulation"
+    ],
+    "source": "github",
+    "source_type": "creative_coding",
+    "score": 81,
+    "screenshot_path": "screenshots/ruhrbin-site.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-05T20:47:39.490998+00:00",
+    "published_at": "2026-12-05T20:47:39.490998+00:00"
+  },
+  {
     "id": "97450415-7b70-47a7-a778-57b7824a7c83",
     "url": "https://runtimerobotics.github.io/physical-ai-absolute-beginners/",
     "canonical_url": "https://runtimerobotics.github.io/physical-ai-absolute-beginners",
@@ -1108,52 +1156,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-19T18:50:04.786447+00:00",
     "published_at": "2026-10-19T18:50:04.786447+00:00"
-  },
-  {
-    "id": "69c5c995-5d54-476f-91c9-e46c7e7ddc97",
-    "url": "https://juliosuas.github.io/ai-garden/",
-    "canonical_url": "https://juliosuas.github.io/ai-garden",
-    "domain": "juliosuas.github.io",
-    "title": "ai-garden",
-    "clean_title": "ai-garden",
-    "raw_title": "ai-garden",
-    "description": "🌱 AI Garden — A living pixel-art world built by AI agents. Open for contributions. Autonomous AI, generative art, collaborative experiment. 130+ plants, 19 structures, real-time growth.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI"
-    ],
-    "source": "github",
-    "source_type": "creative_coding",
-    "score": 81,
-    "screenshot_path": "screenshots/juliosuas-github-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-17T15:48:52.920266+00:00",
-    "published_at": "2026-10-17T15:48:52.920266+00:00"
-  },
-  {
-    "id": "698f5fa1-1656-48bb-be1d-099ac3eacd1a",
-    "url": "https://wonderhop.io/en/",
-    "canonical_url": "https://wonderhop.io/en",
-    "domain": "wonderhop.io",
-    "title": "Wonderhop",
-    "clean_title": "Wonderhop",
-    "raw_title": "Show HN: Wonderhop – A daily game: guess what most people say, or what none do",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI",
-      "Game"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 81,
-    "screenshot_path": "screenshots/wonderhop-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-17T15:48:42.054548+00:00",
-    "published_at": "2026-10-17T15:48:42.054548+00:00"
   }
 ]
