@@ -1,5 +1,52 @@
 [
   {
+    "id": "e9fb30c3-5487-4894-b302-5363aa954709",
+    "url": "https://staroltest.github.io/indie-game-hot/",
+    "canonical_url": "https://staroltest.github.io/indie-game-hot",
+    "domain": "staroltest.github.io",
+    "title": "indie-game-hot",
+    "clean_title": "indie-game-hot",
+    "raw_title": "indie-game-hot",
+    "description": "IndieHOT：每天为独立游戏开发者精选的行业热点（引擎与工具、发行与宣发、开发日志、行业与融资、展会与活动），中文摘要 + 每日日报。Daily indie-game hot topics curated for developers.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI",
+      "Dev Tools",
+      "Game"
+    ],
+    "source": "github",
+    "source_type": "web_experiment",
+    "score": 77,
+    "screenshot_path": "screenshots/staroltest-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-10T03:28:39.655846+00:00",
+    "published_at": "2026-12-10T03:28:39.655846+00:00"
+  },
+  {
+    "id": "ff36c3f0-c97b-45b9-b3f6-ea16ce223993",
+    "url": "http://ygocardcompiler.site/",
+    "canonical_url": "https://ygocardcompiler.site",
+    "domain": "ygocardcompiler.site",
+    "title": "YGOCardCompiler",
+    "clean_title": "YGOCardCompiler",
+    "raw_title": "YGOCardCompiler",
+    "description": "Interactive Yu-Gi-Oh! card effect analyzer, ruling query engine, 2D mechanic visualizer, and Duelist Bootcamp built in Rust & WebAssembly",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/ygocardcompiler-site.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-10T03:28:33.521699+00:00",
+    "published_at": "2026-12-10T03:28:33.521699+00:00"
+  },
+  {
     "id": "36824943-a63a-4e42-8a0c-0b8ac99a23d9",
     "url": "https://revenuedot.app",
     "canonical_url": "https://revenuedot.app",
@@ -1108,55 +1155,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-23T17:33:58.064617+00:00",
     "published_at": "2026-10-23T17:33:58.064617+00:00"
-  },
-  {
-    "id": "b25fb0e7-01e8-41d1-aff1-5b9ad365cf89",
-    "url": "https://xuyw041006-arch.github.io/valorant-detect/",
-    "canonical_url": "https://xuyw041006-arch.github.io/valorant-detect",
-    "domain": "xuyw041006-arch.github.io",
-    "title": "Valorant Detect",
-    "clean_title": "Valorant Detect",
-    "raw_title": "valorant-detect",
-    "description": "Video-based VALORANT object tracking, HUD recognition and structured events, with an English/Chinese interactive demo.",
-    "ai_description": "Watch as AI tracks every bullet, agent, and HUD element in real-time VALORANT gameplay. Dive into the interactive demo and see how machine learning decodes the chaos of competitive matches. ",
-    "category": "AI & ML",
-    "tags": [
-      "valorant",
-      "object-tracking",
-      "hud-recognition",
-      "machine-learning"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 77,
-    "screenshot_path": "screenshots/xuyw041006-arch-github-io.webp",
-    "why_interesting": "It turns a fast-paced esports title into a live data stream, revealing the hidden structure behind the action.",
-    "discovered_at": "2026-10-21T17:29:08.287445+00:00",
-    "published_at": "2026-10-21T17:29:08.287445+00:00"
-  },
-  {
-    "id": "3abf8887-f839-4350-8c07-43c6b36fa186",
-    "url": "https://kevinelong.github.io/ace-shot-diagrams/",
-    "canonical_url": "https://kevinelong.github.io/ace-shot-diagrams",
-    "domain": "kevinelong.github.io",
-    "title": "Ace Shot Diagrams",
-    "clean_title": "Ace Shot Diagrams",
-    "raw_title": "ace-shot-diagrams",
-    "description": "Interactive pool/billiards shot visualization tool with cut angle calculations and shooter's eye view",
-    "ai_description": "Step into the ultimate pool player's perspective with real‑time cut‑angle visualizations that pop like a perfect break. 🎱 Dive in and master every shot instantly!",
-    "category": "Interactive",
-    "tags": [
-      "pool",
-      "billiards",
-      "visualization",
-      "diagrams"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/kevinelong-github-io.webp",
-    "why_interesting": "It turns complex geometry into an intuitive, visual playground for players of any skill.",
-    "discovered_at": "2026-10-21T17:29:00.975227+00:00",
-    "published_at": "2026-10-21T17:29:00.975227+00:00"
   }
 ]
