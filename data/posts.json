@@ -1,5 +1,50 @@
 [
   {
+    "id": "cf6ace86-9235-414d-b84d-65cdaeb9d98f",
+    "url": "https://producertube.org/",
+    "canonical_url": "https://producertube.org",
+    "domain": "producertube.org",
+    "title": "My experiment in adapting",
+    "clean_title": "My experiment in adapting",
+    "raw_title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/producertube-org.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-12T06:02:57.591656+00:00",
+    "published_at": "2026-12-12T06:02:57.591656+00:00"
+  },
+  {
+    "id": "dddc8316-1518-4e60-a92e-c360e509abd6",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+    "canonical_url": "https://simedw.com/2026/12/10/skiva-retro-console",
+    "domain": "simedw.com",
+    "title": "I built a retro",
+    "clean_title": "I built a retro",
+    "raw_title": "Show HN: I built a retro game console for my kids",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "Game"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/simedw-com.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-12T06:02:40.745575+00:00",
+    "published_at": "2026-12-12T06:02:40.745575+00:00"
+  },
+  {
     "id": "e9fb30c3-5487-4894-b302-5363aa954709",
     "url": "https://staroltest.github.io/indie-game-hot/",
     "canonical_url": "https://staroltest.github.io/indie-game-hot",
@@ -1111,49 +1156,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-25T16:46:04.705672+00:00",
     "published_at": "2026-10-25T16:46:04.705672+00:00"
-  },
-  {
-    "id": "6e5e3722-80bc-4593-918f-3c2210e1dc3a",
-    "url": "https://codeandcake.dev/posts/2026-10-22-docker-is-weird",
-    "canonical_url": "https://codeandcake.dev/posts/2026-10-22-docker-is-weird",
-    "domain": "codeandcake.dev",
-    "title": "Docker is weird",
-    "clean_title": "Docker is weird",
-    "raw_title": "Docker is weird",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Weird",
-    "tags": [
-      "Weird"
-    ],
-    "source": "hackernews",
-    "source_type": "best",
-    "score": 73,
-    "screenshot_path": "screenshots/codeandcake-dev.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-23T17:34:24.446267+00:00",
-    "published_at": "2026-10-23T17:34:24.446267+00:00"
-  },
-  {
-    "id": "dcbbfa18-5b25-4955-a607-4d32cd44643a",
-    "url": "https://uberblok.storagebits.workers.dev/",
-    "canonical_url": "https://uberblok.storagebits.workers.dev",
-    "domain": "workers.dev",
-    "title": "Uberblok",
-    "clean_title": "Uberblok",
-    "raw_title": "Show HN: Uberblok – an interactive museum of ZFS internals",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 81,
-    "screenshot_path": "screenshots/uberblok-storagebits-workers-dev.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-23T17:33:58.064617+00:00",
-    "published_at": "2026-10-23T17:33:58.064617+00:00"
   }
 ]
