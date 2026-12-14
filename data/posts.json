@@ -1,5 +1,50 @@
 [
   {
+    "id": "0fb094d9-3401-477f-8a09-8b375dde560b",
+    "url": "https://mizhou22.github.io/TextRecoFromVidAud/",
+    "canonical_url": "https://mizhou22.github.io/textrecofromvidaud",
+    "domain": "mizhou22.github.io",
+    "title": "TextRecoFromVidAud",
+    "clean_title": "TextRecoFromVidAud",
+    "raw_title": "TextRecoFromVidAud",
+    "description": "Audio-visual handwriting reconstruction from a visible pen shaft and writing sounds, with an interactive offline demo.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/mizhou22-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-14T03:56:57.003789+00:00",
+    "published_at": "2026-12-14T03:56:57.003789+00:00"
+  },
+  {
+    "id": "1d1b56b7-fc8a-4e67-b2fc-14673a7849f6",
+    "url": "https://nothing-to-watch.port80.ch",
+    "canonical_url": "https://nothing-to-watch.port80.ch",
+    "domain": "port80.ch",
+    "title": "nothing-to-watch",
+    "clean_title": "nothing-to-watch",
+    "raw_title": "nothing-to-watch",
+    "description": "Experimental webgpu/webgl gallery that can visualize hundreds of thousands of film posters as a voronoi diagram",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "WebGL"
+    ],
+    "source": "github",
+    "source_type": "creative_coding",
+    "score": 81,
+    "screenshot_path": "screenshots/nothing-to-watch-port80-ch.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-14T03:56:46.837808+00:00",
+    "published_at": "2026-12-14T03:56:46.837808+00:00"
+  },
+  {
     "id": "cf6ace86-9235-414d-b84d-65cdaeb9d98f",
     "url": "https://producertube.org/",
     "canonical_url": "https://producertube.org",
@@ -1110,51 +1155,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-27T18:11:26.423885+00:00",
     "published_at": "2026-10-27T18:11:26.423885+00:00"
-  },
-  {
-    "id": "74123786-83aa-4331-adff-18642c5c7504",
-    "url": "http://www.viva100.com/main/view.php?key=20180927010009313",
-    "canonical_url": "https://viva100.com/main/view.php",
-    "domain": "viva100.com",
-    "title": "My Strange Hero",
-    "clean_title": "My Strange Hero",
-    "raw_title": "My Strange Hero",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Weird",
-    "tags": [
-      "Weird",
-      "AI"
-    ],
-    "source": "wikipedia",
-    "source_type": "",
-    "score": 73,
-    "screenshot_path": "screenshots/viva100-com.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-25T16:46:26.009861+00:00",
-    "published_at": "2026-10-25T16:46:26.009861+00:00"
-  },
-  {
-    "id": "a2510c10-9c56-42de-a253-77525ab7c253",
-    "url": "https://entertain.naver.com/read?oid=609&aid=0000009291",
-    "canonical_url": "https://entertain.naver.com/read",
-    "domain": "naver.com",
-    "title": "My Strange Hero",
-    "clean_title": "My Strange Hero",
-    "raw_title": "My Strange Hero",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Weird",
-    "tags": [
-      "Weird",
-      "AI"
-    ],
-    "source": "wikipedia",
-    "source_type": "",
-    "score": 73,
-    "screenshot_path": "screenshots/entertain-naver-com.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-25T16:46:04.705672+00:00",
-    "published_at": "2026-10-25T16:46:04.705672+00:00"
   }
 ]
