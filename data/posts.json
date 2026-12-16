@@ -1,5 +1,50 @@
 [
   {
+    "id": "f953e684-4d24-4449-8975-77fa7a486bb2",
+    "url": "https://jinfer68.github.io/netflix-taiwan-dashboard/",
+    "canonical_url": "https://jinfer68.github.io/netflix-taiwan-dashboard",
+    "domain": "jinfer68.github.io",
+    "title": "netflix-taiwan-dashboard",
+    "clean_title": "netflix-taiwan-dashboard",
+    "raw_title": "netflix-taiwan-dashboard",
+    "description": "Netflix Taiwan rankings dashboard that turns Facebook ranking posts into a structured Excel/JSON data pipeline and interactive React data visualization.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/jinfer68-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-16T06:05:19.806140+00:00",
+    "published_at": "2026-12-16T06:05:19.806140+00:00"
+  },
+  {
+    "id": "a6dc4e43-62fd-42f8-b3c2-cf81065477c6",
+    "url": "https://osangen.github.io/spc-l02-visual-demo/",
+    "canonical_url": "https://osangen.github.io/spc-l02-visual-demo",
+    "domain": "osangen.github.io",
+    "title": "spc-l02-visual-demo",
+    "clean_title": "spc-l02-visual-demo",
+    "raw_title": "spc-l02-visual-demo",
+    "description": "What Leaves the Factory? An interactive data governance case study for Lesson 2.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/osangen-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-16T06:05:12.409208+00:00",
+    "published_at": "2026-12-16T06:05:12.409208+00:00"
+  },
+  {
     "id": "0fb094d9-3401-477f-8a09-8b375dde560b",
     "url": "https://mizhou22.github.io/TextRecoFromVidAud/",
     "canonical_url": "https://mizhou22.github.io/textrecofromvidaud",
@@ -1108,52 +1153,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-29T18:38:00.185146+00:00",
     "published_at": "2026-10-29T18:38:00.185146+00:00"
-  },
-  {
-    "id": "53d7148b-0a10-4798-b66e-229ea0b56562",
-    "url": "https://exywuu.github.io/20Feu/",
-    "canonical_url": "https://exywuu.github.io/20feu",
-    "domain": "exywuu.github.io",
-    "title": "20Feu",
-    "clean_title": "20Feu",
-    "raw_title": "20Feu",
-    "description": "hellfest music-festival creative-coding interactive-experience immersive-web prototype fictional unofficial vanilla-javascript canvas-animation webaudio generative-art accessibility responsive-design scroll-storytelling ai-generated",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI",
-      "Design",
-      "Music"
-    ],
-    "source": "github",
-    "source_type": "creative_coding",
-    "score": 81,
-    "screenshot_path": "screenshots/exywuu-github-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-27T18:11:32.168435+00:00",
-    "published_at": "2026-10-27T18:11:32.168435+00:00"
-  },
-  {
-    "id": "cd77c257-fedc-4eb7-9942-5ce7d2099ec0",
-    "url": "https://lwn.net/SubscriberLink/1102102/0c00e4d550f25f8c/",
-    "canonical_url": "https://lwn.net/subscriberlink/1102102/0c00e4d550f25f8c",
-    "domain": "lwn.net",
-    "title": "Python's experimental JIT to",
-    "clean_title": "Python's experimental JIT to",
-    "raw_title": "Python's experimental JIT to be removed",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Weird",
-    "tags": [
-      "Weird"
-    ],
-    "source": "hackernews",
-    "source_type": "best",
-    "score": 85,
-    "screenshot_path": "screenshots/lwn-net.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-27T18:11:26.423885+00:00",
-    "published_at": "2026-10-27T18:11:26.423885+00:00"
   }
 ]
