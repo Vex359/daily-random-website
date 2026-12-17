@@ -1,5 +1,50 @@
 [
   {
+    "id": "da4de6e3-41f8-40ac-9c19-f21b2b830066",
+    "url": "https://miraflowwer.github.io/WildSense/",
+    "canonical_url": "https://miraflowwer.github.io/wildsense",
+    "domain": "miraflowwer.github.io",
+    "title": "WildSense",
+    "clean_title": "WildSense",
+    "raw_title": "WildSense",
+    "description": "WildSense helps rangers prioritize wildlife sightings near farms. An interactive demo explains each risk score and walks through a simulated response.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 77,
+    "screenshot_path": "screenshots/miraflowwer-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-17T18:03:10.172212+00:00",
+    "published_at": "2026-12-17T18:03:10.172212+00:00"
+  },
+  {
+    "id": "f7e0f93b-538c-4d54-97ef-68ce96f6815b",
+    "url": "https://jeyndd.github.io/nordline/",
+    "canonical_url": "https://jeyndd.github.io/nordline",
+    "domain": "jeyndd.github.io",
+    "title": "nordline",
+    "clean_title": "nordline",
+    "raw_title": "nordline",
+    "description": "Nordline — Interactive freight and logistics portfolio demo · UA / EN / RU",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 77,
+    "screenshot_path": "screenshots/jeyndd-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-17T18:03:05.410972+00:00",
+    "published_at": "2026-12-17T18:03:05.410972+00:00"
+  },
+  {
     "id": "f953e684-4d24-4449-8975-77fa7a486bb2",
     "url": "https://jinfer68.github.io/netflix-taiwan-dashboard/",
     "canonical_url": "https://jinfer68.github.io/netflix-taiwan-dashboard",
@@ -1109,49 +1154,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-10-31T17:21:19.143586+00:00",
     "published_at": "2026-10-31T17:21:19.143586+00:00"
-  },
-  {
-    "id": "9987d4ec-c6f7-4f5f-94a5-c740cbcdb1c7",
-    "url": "https://yavashark.dev/blog/announcing-yavashark/",
-    "canonical_url": "https://yavashark.dev/blog/announcing-yavashark",
-    "domain": "yavashark.dev",
-    "title": "Yavashark",
-    "clean_title": "Yavashark",
-    "raw_title": "Show HN: Yavashark: I've Built a JavaScript Engine Every Day for 950 Days",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Tools",
-    "tags": [
-      "Tools"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 69,
-    "screenshot_path": "screenshots/yavashark-dev.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-29T18:38:03.906133+00:00",
-    "published_at": "2026-10-29T18:38:03.906133+00:00"
-  },
-  {
-    "id": "789abe75-0024-48d4-a16f-d6b2334b120d",
-    "url": "https://witnessory.org",
-    "canonical_url": "https://witnessory.org",
-    "domain": "witnessory.org",
-    "title": "Witnessory",
-    "clean_title": "Witnessory",
-    "raw_title": "Show HN: Witnessory – a signed record of the web's move to post-quantum crypto",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Tools",
-    "tags": [
-      "Tools"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 69,
-    "screenshot_path": "screenshots/witnessory-org.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-29T18:38:00.185146+00:00",
-    "published_at": "2026-10-29T18:38:00.185146+00:00"
   }
 ]
