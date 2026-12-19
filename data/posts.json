@@ -1,5 +1,52 @@
 [
   {
+    "id": "3e57d4bf-aeed-47b5-af11-c96d2168089b",
+    "url": "https://moui-mbt.github.io/mo_creative/",
+    "canonical_url": "https://moui-mbt.github.io/mo_creative",
+    "domain": "moui-mbt.github.io",
+    "title": "mo_creative",
+    "clean_title": "mo_creative",
+    "raw_title": "mo_creative",
+    "description": "MoonBit creative coding kit with p5-style drawing, 13 browser examples, and five playable games",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "Game"
+    ],
+    "source": "github",
+    "source_type": "creative_coding",
+    "score": 81,
+    "screenshot_path": "screenshots/moui-mbt-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-19T17:17:07.779548+00:00",
+    "published_at": "2026-12-19T17:17:07.779548+00:00"
+  },
+  {
+    "id": "b42481a3-d2a2-4d7a-9d5b-aa1140e8d89b",
+    "url": "https://nergal.se",
+    "canonical_url": "https://nergal.se",
+    "domain": "nergal.se",
+    "title": "Voxel Car Game (WebGL)",
+    "clean_title": "Voxel Car Game (WebGL)",
+    "raw_title": "Show HN: Voxel Car Game (WebGL)",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "Game",
+      "WebGL"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/nergal-se.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-19T17:17:02.926556+00:00",
+    "published_at": "2026-12-19T17:17:02.926556+00:00"
+  },
+  {
     "id": "da4de6e3-41f8-40ac-9c19-f21b2b830066",
     "url": "https://miraflowwer.github.io/WildSense/",
     "canonical_url": "https://miraflowwer.github.io/wildsense",
@@ -1108,51 +1155,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-01T18:03:41.912142+00:00",
     "published_at": "2026-11-01T18:03:41.912142+00:00"
-  },
-  {
-    "id": "cc9380b1-ac65-4d0c-a0f0-236e95a70b13",
-    "url": "https://assetfurnace.com",
-    "canonical_url": "https://assetfurnace.com",
-    "domain": "assetfurnace.com",
-    "title": "image-to-3dlab",
-    "clean_title": "image-to-3dlab",
-    "raw_title": "image-to-3dlab",
-    "description": "AssetFurnace: the most complete open-source image-to-3D pipeline (Oct 2026). Prompt or picture → textured, rigged, animated game character, locally on Apple Silicon or NVIDIA. Pixal3D, TRELLIS.2, Hunyuan3D, SF3D, auto-rig and 21 moves. For indie game devs and 3D artists. Free, Apache-2.0.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "3D",
-      "Game"
-    ],
-    "source": "github",
-    "source_type": "web_experiment",
-    "score": 81,
-    "screenshot_path": "screenshots/assetfurnace-com.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-31T17:21:33.173362+00:00",
-    "published_at": "2026-10-31T17:21:33.173362+00:00"
-  },
-  {
-    "id": "32cec0a0-a131-4146-a46b-7698f453d233",
-    "url": "https://colorful-climate.vercel.app",
-    "canonical_url": "https://colorful-climate.vercel.app",
-    "domain": "colorful-climate.vercel.app",
-    "title": "Our_Curious_Climate",
-    "clean_title": "Our_Curious_Climate",
-    "raw_title": "Our_Curious_Climate",
-    "description": "Interactive and vibrant weather file visualizer tool",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/colorful-climate-vercel-app.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-10-31T17:21:19.143586+00:00",
-    "published_at": "2026-10-31T17:21:19.143586+00:00"
   }
 ]
