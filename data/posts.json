@@ -1,5 +1,52 @@
 [
   {
+    "id": "d330ad2d-606a-45e7-8d72-426f34862194",
+    "url": "https://erkansoftwaredeveloper.github.io/bmi_calorie_calculator/",
+    "canonical_url": "https://erkansoftwaredeveloper.github.io/bmi_calorie_calculator",
+    "domain": "erkansoftwaredeveloper.github.io",
+    "title": "bmi_calorie_calculator",
+    "clean_title": "bmi_calorie_calculator",
+    "raw_title": "bmi_calorie_calculator",
+    "description": "Interactive BMI & Calorie Calculator  Real-time 3D body visualization",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "3D",
+      "Dev Tools"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/erkansoftwaredeveloper-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-21T21:15:21.181534+00:00",
+    "published_at": "2026-12-21T21:15:21.181534+00:00"
+  },
+  {
+    "id": "e222c8ed-b090-4c8c-be56-fed52c59040b",
+    "url": "https://vehicle-fleet-optimizer-2d.onrender.com",
+    "canonical_url": "https://vehicle-fleet-optimizer-2d.onrender.com",
+    "domain": "vehicle-fleet-optimizer-2d.onrender.com",
+    "title": "vehicle-fleet-optimizer-2d",
+    "clean_title": "vehicle-fleet-optimizer-2d",
+    "raw_title": "vehicle-fleet-optimizer-2d",
+    "description": "Experiments in autonomous 2D fleet coordination: a realistic collision-free space-time Hybrid A* planner, supervised policies trained from planned trajectories, and reinforcement-learning stage. Includes desktop and web interfaces. [WIP]",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/vehicle-fleet-optimizer-2d-onrender-com.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-21T21:15:15.014583+00:00",
+    "published_at": "2026-12-21T21:15:15.014583+00:00"
+  },
+  {
     "id": "3e57d4bf-aeed-47b5-af11-c96d2168089b",
     "url": "https://moui-mbt.github.io/mo_creative/",
     "canonical_url": "https://moui-mbt.github.io/mo_creative",
@@ -1108,52 +1155,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-03T19:43:30.662054+00:00",
     "published_at": "2026-11-03T19:43:30.662054+00:00"
-  },
-  {
-    "id": "31322cbc-14e4-435f-9b77-df5c3c580120",
-    "url": "https://kiang.github.io/flooding/",
-    "canonical_url": "https://kiang.github.io/flooding",
-    "domain": "kiang.github.io",
-    "title": "fhy.wra.gov.tw",
-    "clean_title": "fhy.wra.gov.tw",
-    "raw_title": "fhy.wra.gov.tw",
-    "description": "This project collects real-time data from flooding sensors across Taiwan and visualizes it on an interactive map.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/kiang-github-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-01T18:03:51.425663+00:00",
-    "published_at": "2026-11-01T18:03:51.425663+00:00"
-  },
-  {
-    "id": "b7b7115e-65b6-4c38-af4f-fee5406e1a47",
-    "url": "https://healthorbit.onrender.com/",
-    "canonical_url": "https://healthorbit.onrender.com",
-    "domain": "healthorbit.onrender.com",
-    "title": "HealthOrbit",
-    "clean_title": "HealthOrbit",
-    "raw_title": "HealthOrbit",
-    "description": "HealthOrbit is an AI-assisted personal health intelligence platform that unifies medical records, wearable health data, longitudinal health trends, and context-aware AI insights in one secure dashboard, featuring interactive 3D body visualization and analysis of medical reports, including X-rays, brain imaging, laboratory results, and other clinica",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "3D",
-      "AI"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/healthorbit-onrender-com.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-01T18:03:41.912142+00:00",
-    "published_at": "2026-11-01T18:03:41.912142+00:00"
   }
 ]
