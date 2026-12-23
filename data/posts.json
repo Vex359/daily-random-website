@@ -1,5 +1,51 @@
 [
   {
+    "id": "5b388337-3c21-4020-b9ee-e30fcb9a9943",
+    "url": "https://ahmadkaddah.github.io/Security-Playground/",
+    "canonical_url": "https://ahmadkaddah.github.io/security-playground",
+    "domain": "ahmadkaddah.github.io",
+    "title": "Security-Playground",
+    "clean_title": "Security-Playground",
+    "raw_title": "Security-Playground",
+    "description": "Interactive demos for learning common web vulnerabilities in a safe, local playground. | عروض تفاعلية لتعلم ثغرات الويب الشائعة ببيئة آمنة",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/ahmadkaddah-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-23T19:15:05.387528+00:00",
+    "published_at": "2026-12-23T19:15:05.387528+00:00"
+  },
+  {
+    "id": "edd77145-5ee2-4f43-9e64-9d65d1a167c9",
+    "url": "https://games.appbrain.com/game/ski",
+    "canonical_url": "https://games.appbrain.com/game/ski",
+    "domain": "appbrain.com",
+    "title": "Ski simulator in the",
+    "clean_title": "Ski simulator in the",
+    "raw_title": "Show HN: Ski simulator in the Swiss Alps (real geo data)",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "AI",
+      "Game"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/games-appbrain-com.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-23T19:14:59.778621+00:00",
+    "published_at": "2026-12-23T19:14:59.778621+00:00"
+  },
+  {
     "id": "d330ad2d-606a-45e7-8d72-426f34862194",
     "url": "https://erkansoftwaredeveloper.github.io/bmi_calorie_calculator/",
     "canonical_url": "https://erkansoftwaredeveloper.github.io/bmi_calorie_calculator",
@@ -1110,50 +1156,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-05T20:12:20.176403+00:00",
     "published_at": "2026-11-05T20:12:20.176403+00:00"
-  },
-  {
-    "id": "16c4778a-f866-4f29-93ec-03930c2405ad",
-    "url": "https://p.migdal.pl/warsaw-vibe-voxel/",
-    "canonical_url": "https://p.migdal.pl/warsaw-vibe-voxel",
-    "domain": "migdal.pl",
-    "title": "Warsaw in voxels",
-    "clean_title": "Warsaw in voxels",
-    "raw_title": "Show HN: Warsaw in voxels – An interactive 3D map of the city centre",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "3D"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 81,
-    "screenshot_path": "screenshots/p-migdal-pl.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-03T19:44:04.898498+00:00",
-    "published_at": "2026-11-03T19:44:04.898498+00:00"
-  },
-  {
-    "id": "c5b20a7f-1393-454b-856d-fb5e8b609f52",
-    "url": "https://concepts.laxmena.com/",
-    "canonical_url": "https://concepts.laxmena.com",
-    "domain": "laxmena.com",
-    "title": "Interactive notes on RLHF,",
-    "clean_title": "Interactive notes on RLHF,",
-    "raw_title": "Show HN: Interactive notes on RLHF, attention, LoRA and LLM evals",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive"
-    ],
-    "source": "hackernews",
-    "source_type": "show_hn",
-    "score": 81,
-    "screenshot_path": "screenshots/concepts-laxmena-com.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-03T19:43:30.662054+00:00",
-    "published_at": "2026-11-03T19:43:30.662054+00:00"
   }
 ]
