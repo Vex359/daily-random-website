@@ -1,5 +1,50 @@
 [
   {
+    "id": "09620c0f-342d-43d6-9f6e-02c367decfd8",
+    "url": "https://jkunst.com/visual-data-lab/",
+    "canonical_url": "https://jkunst.com/visual-data-lab",
+    "domain": "jkunst.com",
+    "title": "visual-data-lab",
+    "clean_title": "visual-data-lab",
+    "raw_title": "visual-data-lab",
+    "description": "Interactive experiments in data, statistics, and machine learning.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 85,
+    "screenshot_path": "screenshots/jkunst-com.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-25T18:56:50.872235+00:00",
+    "published_at": "2026-12-25T18:56:50.872235+00:00"
+  },
+  {
+    "id": "a45aa205-5e1d-4ca3-8bc0-75c5bff8236f",
+    "url": "https://pixelart.studio/",
+    "canonical_url": "https://pixelart.studio",
+    "domain": "pixelart.studio",
+    "title": "Open-source Pixel Art games",
+    "clean_title": "Open-source Pixel Art games",
+    "raw_title": "Show HN: Open-source Pixel Art games harness",
+    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "Game"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 85,
+    "screenshot_path": "screenshots/pixelart-studio.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-25T18:56:45.109086+00:00",
+    "published_at": "2026-12-25T18:56:45.109086+00:00"
+  },
+  {
     "id": "5b388337-3c21-4020-b9ee-e30fcb9a9943",
     "url": "https://ahmadkaddah.github.io/Security-Playground/",
     "canonical_url": "https://ahmadkaddah.github.io/security-playground",
@@ -1111,50 +1156,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-07T17:52:13.487382+00:00",
     "published_at": "2026-11-07T17:52:13.487382+00:00"
-  },
-  {
-    "id": "2abe8bd1-d904-4a19-88b8-cae979875d53",
-    "url": "https://eyadzein.vercel.apphttps://eyadzein.vercel.app",
-    "canonical_url": "https://eyadzein.vercel.apphttps//eyadzein.vercel.app",
-    "domain": "vercel.apphttps",
-    "title": "eyad-portfolio",
-    "clean_title": "eyad-portfolio",
-    "raw_title": "eyad-portfolio",
-    "description": "Interactive single-page portfolio with three switchable modes, animated SVG/CSS skill visualizations and hash-based routing. Built with vanilla HTML, CSS and JavaScript.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/eyadzein-vercel-apphttps.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-05T20:12:27.051123+00:00",
-    "published_at": "2026-11-05T20:12:27.051123+00:00"
-  },
-  {
-    "id": "7a7aee09-4ac6-4b25-b910-23c1c41ee2b4",
-    "url": "https://mwakidenis.pages.dev/",
-    "canonical_url": "https://mwakidenis.pages.dev",
-    "domain": "mwakidenis.pages.dev",
-    "title": "portfolio_website",
-    "clean_title": "portfolio_website",
-    "raw_title": "portfolio_website",
-    "description": "💼 Portfolio | 🌐 Web & Mobile Projects | 💻 Clean Code | 🎨 UI/UX Design | 🚀 Fast & Interactive | 🌟 Modern Tech | 📫 Connect | 🔗 Live Demos | 🤝 Collaboration | ✨ Enjoy!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "Design"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 81,
-    "screenshot_path": "screenshots/mwakidenis-pages-dev.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-05T20:12:20.176403+00:00",
-    "published_at": "2026-11-05T20:12:20.176403+00:00"
   }
 ]

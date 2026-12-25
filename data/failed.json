@@ -238,5 +238,15 @@
     "details": {
       "phase": "collection"
     }
+  },
+  {
+    "url": "https://interactive-machine-learning-algori.vercel.app",
+    "source": "github",
+    "error": "Site returned HTTP 404: https://interactive-machine-learning-algori.vercel.app",
+    "error_type": "permanent",
+    "timestamp": "2026-12-25T18:56:45.195976+00:00",
+    "details": {
+      "phase": "enrich_and_publish"
+    }
   }
 ]
