@@ -1,5 +1,53 @@
 [
   {
+    "id": "903e7f50-f061-4a37-a4fd-cc0e917826a4",
+    "url": "https://buttercannfly.github.io/awesome/games/",
+    "canonical_url": "https://buttercannfly.github.io/awesome/games",
+    "domain": "buttercannfly.github.io",
+    "title": "awesome-games",
+    "clean_title": "awesome-games",
+    "raw_title": "awesome-games",
+    "description": "Live-verified directory of open-source browser games, HTML5 puzzles, indie builds & game engines — dead-link-free, searchable web UI & RSS.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "Game"
+    ],
+    "source": "github",
+    "source_type": "web_experiment",
+    "score": 77,
+    "screenshot_path": "screenshots/buttercannfly-github-io.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-27T18:13:18.185753+00:00",
+    "published_at": "2026-12-27T18:13:18.185753+00:00"
+  },
+  {
+    "id": "6d202bb9-9321-4512-9367-2377ebad5452",
+    "url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+    "canonical_url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+    "domain": "chatgpt.site",
+    "title": "Park Chess",
+    "clean_title": "Park Chess",
+    "raw_title": "Show HN: A fun chess game I made for my kid",
+    "description": "Sun-dappled squares, playful pieces, and a chessboard that feels like a breezy afternoon in the park. Jump in and make your next move feel like pure play ♟️",
+    "ai_description": "Sun-dappled squares, playful pieces, and a chessboard that feels like a breezy afternoon in the park. Jump in and make your next move feel like pure play ♟️",
+    "category": "Games",
+    "tags": [
+      "chess",
+      "browser game",
+      "family friendly",
+      "casual"
+    ],
+    "source": "hackernews",
+    "source_type": "show_hn",
+    "score": 81,
+    "screenshot_path": "screenshots/chess-in-the-park-crisp-rain-5916-chatgpt-site.webp",
+    "why_interesting": "It turns chess into a bright, kid-friendly park adventure that feels inviting instead of intimidating.",
+    "discovered_at": "2026-12-27T18:13:10.267729+00:00",
+    "published_at": "2026-12-27T18:13:10.267729+00:00"
+  },
+  {
     "id": "09620c0f-342d-43d6-9f6e-02c367decfd8",
     "url": "https://jkunst.com/visual-data-lab/",
     "canonical_url": "https://jkunst.com/visual-data-lab",
@@ -1110,51 +1158,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-09T22:37:44.205622+00:00",
     "published_at": "2026-11-09T22:37:44.205622+00:00"
-  },
-  {
-    "id": "bfe87b15-5b1e-43c0-b274-22b4d79bf8f2",
-    "url": "https://kalyan-s-portfolio.vercel.app",
-    "canonical_url": "https://kalyan-s-portfolio.vercel.app",
-    "domain": "kalyan-s-portfolio.vercel.app",
-    "title": "kalyan-s-portfolio",
-    "clean_title": "kalyan-s-portfolio",
-    "raw_title": "kalyan-s-portfolio",
-    "description": "💼 Interactive professional portfolio website showcasing full-stack applications, interactive demos, and AI integrations.",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 77,
-    "screenshot_path": "screenshots/kalyan-s-portfolio-vercel-app.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-07T17:52:20.668530+00:00",
-    "published_at": "2026-11-07T17:52:20.668530+00:00"
-  },
-  {
-    "id": "63a715d2-2efd-41cb-884b-538cd0db1d8b",
-    "url": "https://crisdisclafani.github.io/gulf-aquaculture-experience/",
-    "canonical_url": "https://crisdisclafani.github.io/gulf-aquaculture-experience",
-    "domain": "crisdisclafani.github.io",
-    "title": "gulf-aquaculture-experience",
-    "clean_title": "gulf-aquaculture-experience",
-    "raw_title": "gulf-aquaculture-experience",
-    "description": "Concept demo: An Interactive Journey from Egg to Harvest — real-time 3D web experience",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "3D"
-    ],
-    "source": "github",
-    "source_type": "interactive",
-    "score": 77,
-    "screenshot_path": "screenshots/crisdisclafani-github-io.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-07T17:52:13.487382+00:00",
-    "published_at": "2026-11-07T17:52:13.487382+00:00"
   }
 ]
