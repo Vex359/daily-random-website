@@ -1,5 +1,51 @@
 [
   {
+    "id": "0e5e7f9d-be6f-4aec-993f-99ac9f7daf05",
+    "url": "https://chemistry-3d-lab-eight.vercel.app",
+    "canonical_url": "https://chemistry-3d-lab-eight.vercel.app",
+    "domain": "chemistry-3d-lab-eight.vercel.app",
+    "title": "chemistry-3d-lab",
+    "clean_title": "chemistry-3d-lab",
+    "raw_title": "chemistry-3d-lab",
+    "description": "Interactive 3D Chemistry Reaction Lab - combine chemical elements and visualize real reactions in 3D",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "3D"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/chemistry-3d-lab-eight-vercel-app.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-29T20:17:50.193203+00:00",
+    "published_at": "2026-12-29T20:17:50.193203+00:00"
+  },
+  {
+    "id": "97bb8e4d-76a5-4c95-b670-f768d6477888",
+    "url": "https://world-trace-ten.vercel.app",
+    "canonical_url": "https://world-trace-ten.vercel.app",
+    "domain": "world-trace-ten.vercel.app",
+    "title": "World-Trace",
+    "clean_title": "World-Trace",
+    "raw_title": "World-Trace",
+    "description": "An interactive 3D global infrastructure explorer visualizing undersea internet cables, data centers, network connections, and the technology powering our connected world.",
+    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
+    "category": "Interactive",
+    "tags": [
+      "Interactive",
+      "3D"
+    ],
+    "source": "github",
+    "source_type": "interactive",
+    "score": 81,
+    "screenshot_path": "screenshots/world-trace-ten-vercel-app.webp",
+    "why_interesting": "Curated for your interest",
+    "discovered_at": "2026-12-29T20:17:44.775605+00:00",
+    "published_at": "2026-12-29T20:17:44.775605+00:00"
+  },
+  {
     "id": "903e7f50-f061-4a37-a4fd-cc0e917826a4",
     "url": "https://buttercannfly.github.io/awesome/games/",
     "canonical_url": "https://buttercannfly.github.io/awesome/games",
@@ -1111,52 +1157,5 @@
     "why_interesting": "Curated for your interest",
     "discovered_at": "2026-11-11T19:48:25.338627+00:00",
     "published_at": "2026-11-11T19:48:25.338627+00:00"
-  },
-  {
-    "id": "9cddf72f-4b54-4120-81b7-fb26f2417c79",
-    "url": "https://developer.mozilla.org/de/",
-    "canonical_url": "https://developer.mozilla.org/de",
-    "domain": "mozilla.org",
-    "title": "translated-content-de",
-    "clean_title": "translated-content-de",
-    "raw_title": "translated-content-de",
-    "description": "Experimental German locale for MDN, aimed at German-speaking users that prefer to read MDN Web Docs in their native language",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "AI",
-      "Dev Tools"
-    ],
-    "source": "github",
-    "source_type": "web_experiment",
-    "score": 77,
-    "screenshot_path": "screenshots/developer-mozilla-org.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-09T22:37:53.129353+00:00",
-    "published_at": "2026-11-09T22:37:53.129353+00:00"
-  },
-  {
-    "id": "3d13d0b9-5035-46f7-bf0a-ec1ddab0750e",
-    "url": "https://grand-theft-coconut-creek.vercel.app",
-    "canonical_url": "https://grand-theft-coconut-creek.vercel.app",
-    "domain": "grand-theft-coconut-creek.vercel.app",
-    "title": "Indie-Games",
-    "clean_title": "Indie-Games",
-    "raw_title": "Indie-Games",
-    "description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "ai_description": "Discover something interesting on the internet today. This curated pick stands out from the noise. Check it out!",
-    "category": "Interactive",
-    "tags": [
-      "Interactive",
-      "Game"
-    ],
-    "source": "github",
-    "source_type": "web_experiment",
-    "score": 77,
-    "screenshot_path": "screenshots/grand-theft-coconut-creek-vercel-app.webp",
-    "why_interesting": "Curated for your interest",
-    "discovered_at": "2026-11-09T22:37:44.205622+00:00",
-    "published_at": "2026-11-09T22:37:44.205622+00:00"
   }
 ]
